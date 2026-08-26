@@ -1,5 +1,18 @@
-# caesar-cipher-python
+# Caesar Cipher in Python 🔐
 
-This project is a Python script that implements the classic Caesar cipher algorithm. It allows users to easily encrypt and decrypt text by shifting the letters of the alphabet by a user-defined number of positions, showcasing fundamental programming logic and string manipulation.
+A simple and interactive Python script that encrypts and decrypts text using the classic Caesar cipher algorithm. 
 
-Este proyecto es un script en Python que implementa el clásico algoritmo del cifrado César. Permite a los usuarios cifrar y descifrar texto fácilmente desplazando las letras del alfabeto un número de posiciones definido por el usuario, demostrando lógica de programación fundamental y manipulación de cadenas de texto.
+## About the Project
+This script was built to practice fundamental programming logic. It shifts the letters of the alphabet by a user-defined number of positions to obscure or reveal messages.
+
+## Features
+- **Encryption & Decryption:** Allows the user to choose whether to encode or decode a message.
+- **Custom Shift:** The user can input any shift value.
+- **String Manipulation:** Utilizes programmatic string slicing and conditional logic to handle alphabet wrapping, ensuring uppercase, lowercase, and special characters are treated correctly.
+
+## Tech Stack
+- Python 3
+
+## How to Run
+Run the script in your terminal:
+`python3 caesar_cipher.py`
